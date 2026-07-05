@@ -1,0 +1,22 @@
+--- GET khanacademy.org/.env ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/.git/config ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/dump.sql ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/admin ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/api ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/backup ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/wp-admin ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/config.php ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/sitemap.xml ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/robots.txt ---
+HTTP 308 | Size: 0
+--- GET khanacademy.org/crossdomain.xml ---
+HTTP 308 | Size: 0

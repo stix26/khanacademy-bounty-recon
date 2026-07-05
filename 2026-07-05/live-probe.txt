@@ -1,0 +1,20 @@
+--- www.es.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.134549s
+--- buildmaster.khanacademy.org ---
+HTTP 000 | IP: 34.102.215.26 | Time: 0.054048s
+--- cname.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.124516s
+--- it.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.127230s
+--- mail2.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.135052s
+--- ru.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.128869s
+--- ur.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.129651s
+--- api-explorer.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.135926s
+--- data.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.128992s
+--- pl.khanacademy.org ---
+HTTP 200 | IP: 151.101.45.42 | Time: 0.130084s
